@@ -1,7 +1,7 @@
 import {views,type createCamera} from '../player/camera';
 export function createHUD(host:HTMLElement){
  host.insertAdjacentHTML('beforeend',`
- <header class="hud-header"><a class="wordmark" href="/" aria-label="CyberLab 首页"><span class="brand-symbol">C<span>∕</span></span><span>CYBER<span class="brand-light">LAB</span><small>IMMERSIVE RESEARCH ENVIRONMENT</small></span></a><div class="telemetry"><span class="online"><i></i>系统在线</span><span><b id="fps">—</b> FPS</span><time id="clock">00:00:00</time></div></header>
+ <header class="hud-header"><a class="wordmark" href="${import.meta.env.BASE_URL}" aria-label="CyberLab 首页"><span class="brand-symbol">C<span>∕</span></span><span>CYBER<span class="brand-light">LAB</span><small>IMMERSIVE RESEARCH ENVIRONMENT</small></span></a><div class="telemetry"><span class="online"><i></i>系统在线</span><span><b id="fps">—</b> FPS</span><time id="clock">00:00:00</time></div></header>
  <div class="location"><span class="location-dot"></span><span id="floor-name">夜城 · 132F</span><span class="location-line"></span><span id="view-name">观景窗 · 高层 132F</span></div>
  <aside class="intro" id="intro"><div class="section-label">NIGHTFALL / MEGACITY 2077</div><h1>窗外，一座<br/><span>不眠的未来。</span></h1><p>132 层之上，暴雨穿过城市峡谷。<br/>进入实验室，亲自走向这片夜色。</p><button class="enter-button" id="enter">Click to Enter <span>↗</span></button><div class="stage-note">第一人称探索 <span> / </span> CYBERLAB V2</div><p id="lock-message" role="status"></p></aside>
  <button id="resume" class="resume" hidden>Click to Enter <span>继续探索 · 锁定鼠标</span></button>

@@ -24,6 +24,10 @@ Three.js + TypeScript + Vite。原创程序化实验室及 3D 巨型都市，无
 
 修改：`src/objects/living.ts`、`src/main.ts`、`src/interaction/system.ts`、`src/ui/devicePanels.ts`、`src/ui/devices.css`；新增 `src/ui/livingPanels.ts`、`scripts/inspect-living.cjs`。本轮已通过构建、两层碰撞测试和生活设备浏览器测试（真实 E 键、休息与起身、ESC 恢复、供水开关、速度同步、停止计量及关闭后保留设备状态）；浏览器无页面错误。截图在 `artifacts/living-*.png`。用水量和里程为本地模拟，本轮不持久化到刷新之后。
 
+## GitHub Pages
+
+生产站点是 https://ra1nveil-911.github.io/cyberlab/ 。`npm run build` 把资源路径写到 `/cyberlab/`；本地 `npm run dev` 仍从 http://127.0.0.1:5173/ 提供。推送到 `main` 后，`.github/workflows/deploy.yml` 执行 `npm ci` 与 `npm run build`，并把 `dist` 部署到 GitHub Pages。仓库 Settings → Pages → Build and deployment → Source 需要选择 GitHub Actions，这一项不能由工作流文件本身打开。
+
 ## 启动
 
 ```sh
